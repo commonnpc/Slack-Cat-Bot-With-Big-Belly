@@ -21,7 +21,7 @@ const app = new App({
             message.subtype === "file_share" ||
             message.subtype === "thread_broadcast"
         ) {
-            await say(":cat-wires meow");
+            await say(":cat-wires: meow");
         }
     });
     app.message('purr', async ({ message, say}) => {

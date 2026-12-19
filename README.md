@@ -16,4 +16,4 @@ Demo channel, where u can try him out: https://hackclub.enterprise.slack.com/arc
 
 I hope you enjoy!
 
-PS, I wanted someone to test it, but nobody wanted to :(, so I just tested it myself and it workes perfectly.
+Fral3mega tested it and it works.
